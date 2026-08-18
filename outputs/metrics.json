@@ -1,0 +1,75 @@
+{
+  "config": {
+    "lr": 0.1,
+    "epochs": 2000,
+    "seed": 42,
+    "test_frac": 0.2,
+    "threshold": 0.5,
+    "positive_class": "unsafe (original Potability=0)"
+  },
+  "counts": {
+    "train_rows": 2621,
+    "test_rows": 655
+  },
+  "final_train_loss": 0.6691396832466125,
+  "test_auc": 0.5208707271349368,
+  "train_metrics": {
+    "accuracy": 0.605494086226631,
+    "precision": 0.605494086226631,
+    "recall": 1.0,
+    "tp": 1587,
+    "fp": 1034,
+    "tn": 0,
+    "fn": 0
+  },
+  "test_metrics": {
+    "accuracy": 0.6274809160305344,
+    "precision": 0.6274809160305344,
+    "recall": 1.0,
+    "tp": 411,
+    "fp": 244,
+    "tn": 0,
+    "fn": 0
+  },
+  "baseline_metrics": {
+    "accuracy": 0.6274809160305344,
+    "precision": 0.6274809160305344,
+    "recall": 1.0,
+    "tp": 411,
+    "fp": 244,
+    "tn": 0,
+    "fn": 0
+  },
+  "threshold_sweep": [
+    {
+      "threshold": 0.5,
+      "accuracy": 0.627,
+      "precision": 0.627,
+      "recall": 1.0
+    },
+    {
+      "threshold": 0.55,
+      "accuracy": 0.627,
+      "precision": 0.631,
+      "recall": 0.976
+    },
+    {
+      "threshold": 0.6,
+      "accuracy": 0.544,
+      "precision": 0.643,
+      "recall": 0.613
+    },
+    {
+      "threshold": 0.62,
+      "accuracy": 0.455,
+      "precision": 0.632,
+      "recall": 0.314
+    },
+    {
+      "threshold": 0.65,
+      "accuracy": 0.383,
+      "precision": 0.606,
+      "recall": 0.049
+    }
+  ]
+}
